@@ -1,2 +1,4 @@
-# My-practise-projects
-I'm learing Python and those are my projects to practise 
+# My-practice-projects
+I'm learning Python and those are my projects to practice 
+
+First code's role is to tell clients at which gate their flight will leave.
